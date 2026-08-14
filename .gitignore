@@ -1,0 +1,6 @@
+pii_redactor/__pycache__/
+*.pyc
+*.pdf
+page-*.jpg
+Red_Herring_Prospectus.docx
+
